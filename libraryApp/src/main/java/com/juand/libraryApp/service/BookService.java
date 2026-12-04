@@ -14,6 +14,8 @@ public class BookService {
     private final BookRepository bookRepository;
     private final Set<String> authors = new TreeSet<>();
 
+    String hola = "";
+
     public BookService(BookRepository bookRepository) {
         this.bookRepository = bookRepository;
     }
