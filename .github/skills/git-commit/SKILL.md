@@ -3,7 +3,6 @@ name: git-commit-skill
 description: 'Usa esta skill cuando el usuario quiera crear un commit de Git o dividir los cambios en más de un commit. También úsala si invoca "/git-commit-skill" o pide un commit convencional. La skill examina las diferencias, prepara los archivos relacionados, redacta un mensaje de Conventional Commits y ejecuta git commit. No la uses si el usuario solo quiere un mensaje de commit, sin crear el commit. No la uses para hacer push, abrir un pull request, rebase ni modificar el historial de commits.'
 license: MIT
 compatibility: 'Requiere Git. La opción `--resolved` de `git add` requiere Git 2.56 o posterior. Las versiones anteriores usan la alternativa del paso 3.'
-allowed-tools: shell(git:*)
 ---
 
 # Crear commits con Conventional Commits
