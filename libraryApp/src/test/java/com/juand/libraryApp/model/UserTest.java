@@ -9,8 +9,6 @@ import java.util.ArrayList;
 import java.util.List;
 import org.junit.jupiter.api.Test;
 
-import com.juand.libraryApp.model.Loan;
-import com.juand.libraryApp.model.User;
 
 public class UserTest {
 

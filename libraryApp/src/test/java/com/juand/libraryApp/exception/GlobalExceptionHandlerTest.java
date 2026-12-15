@@ -6,7 +6,6 @@ import org.junit.jupiter.api.Test;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 
-import com.juand.libraryApp.exception.GlobalExceptionHandler;
 import com.juand.libraryApp.exception.custom.BookAlreadyLoanedException;
 import com.juand.libraryApp.exception.custom.BookNotFoundException;
 import com.juand.libraryApp.exception.custom.InvalidBookException;

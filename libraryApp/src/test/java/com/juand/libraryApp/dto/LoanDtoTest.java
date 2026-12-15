@@ -4,8 +4,6 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 
 import org.junit.jupiter.api.Test;
 
-import com.juand.libraryApp.dto.BookDto;
-import com.juand.libraryApp.dto.LoanDto;
 import com.juand.libraryApp.model.Book;
 import com.juand.libraryApp.model.Loan;
 import com.juand.libraryApp.model.User;

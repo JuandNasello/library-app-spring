@@ -8,7 +8,6 @@ import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.autoconfigure.orm.jpa.DataJpaTest;
 
 import com.juand.libraryApp.model.Book;
-import com.juand.libraryApp.repository.BookRepository;
 
 @DataJpaTest
 public class BookRepositoryTest {

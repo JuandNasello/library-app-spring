@@ -11,9 +11,6 @@ import org.springframework.boot.test.autoconfigure.orm.jpa.TestEntityManager;
 import com.juand.libraryApp.model.Book;
 import com.juand.libraryApp.model.Loan;
 import com.juand.libraryApp.model.User;
-import com.juand.libraryApp.repository.BookRepository;
-import com.juand.libraryApp.repository.LoanRepository;
-import com.juand.libraryApp.repository.UserRepository;
 
 @DataJpaTest
 class LoanRepositoryTest {

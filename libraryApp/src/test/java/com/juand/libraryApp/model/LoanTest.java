@@ -5,9 +5,6 @@ import static org.junit.jupiter.api.Assertions.assertSame;
 
 import org.junit.jupiter.api.Test;
 
-import com.juand.libraryApp.model.Book;
-import com.juand.libraryApp.model.Loan;
-import com.juand.libraryApp.model.User;
 
 public class LoanTest {
 

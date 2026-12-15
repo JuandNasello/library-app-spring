@@ -12,7 +12,6 @@ import org.mockito.InjectMocks;
 import org.mockito.Mock;
 import org.mockito.junit.jupiter.MockitoExtension;
 
-import com.juand.libraryApp.exception.custom.BookNotFoundException;
 import com.juand.libraryApp.model.Book;
 import com.juand.libraryApp.model.User;
 import com.juand.libraryApp.repository.BookRepository;

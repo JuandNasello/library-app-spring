@@ -17,7 +17,6 @@ import com.juand.libraryApp.exception.custom.BookNotFoundException;
 import com.juand.libraryApp.exception.custom.InvalidBookException;
 import com.juand.libraryApp.model.Book;
 import com.juand.libraryApp.repository.BookRepository;
-import com.juand.libraryApp.service.BookService;
 
 @ExtendWith(MockitoExtension.class)
 class BookServiceTest {

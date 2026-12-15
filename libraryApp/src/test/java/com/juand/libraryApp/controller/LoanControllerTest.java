@@ -13,7 +13,6 @@ import org.springframework.http.MediaType;
 import org.springframework.test.web.servlet.MockMvc;
 
 import com.juand.libraryApp.config.SecurityConfig;
-import com.juand.libraryApp.controller.LoanController;
 import com.juand.libraryApp.model.Book;
 import com.juand.libraryApp.service.LoanService;
 

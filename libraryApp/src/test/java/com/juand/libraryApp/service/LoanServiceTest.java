@@ -27,7 +27,6 @@ import com.juand.libraryApp.model.User;
 import com.juand.libraryApp.repository.BookRepository;
 import com.juand.libraryApp.repository.LoanRepository;
 import com.juand.libraryApp.repository.UserRepository;
-import com.juand.libraryApp.service.LoanService;
 
 @ExtendWith(MockitoExtension.class)
 class LoanServiceTest {
